@@ -4,7 +4,7 @@ Diagnostic test Oximetry, 通过不同波长红外线吸收率对比，得到血
 广泛应用与心肺疾病患者，监测血氧数据，手术室、ICU、病房、家庭，推而广之，个人健康？
 [http://wenku.baidu.com/view/a0fa2ff77c1cfad6195fa711.html]
 
-#行业领袖leader：
+##1.行业领袖leader：
 Covidien（泰科下属），品牌Nellcor，[http://www.covidien.com/]
 pulse oximetry
 
