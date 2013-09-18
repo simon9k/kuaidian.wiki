@@ -14,6 +14,7 @@ pulse oximetry的厂家多一些（china，上百个，包括贸易商），专�
 ###* 来自：ebay
 1. 上海贝瑞：[http://berry-med.com/]，1000万年产值
 1. 深圳市曼克科技有限公司:[http://www.medke.com/] 地面积1600 平方米，员工近100 人
+
 ###* 来自：globalsources
 1.深圳惠尔泰电子科技有限公司：[http://www.huiertai-med.com]
 
