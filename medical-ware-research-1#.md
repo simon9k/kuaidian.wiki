@@ -17,4 +17,5 @@ pulse oximetry的厂家多一些（china，上百个，包括贸易商），专�
 ###*来自：globalsources
 1.深圳惠尔泰电子科技有限公司：[http://www.huiertai-med.com]
 
-产品品质？销售渠道？
+*产品品质？
+*销售渠道？
