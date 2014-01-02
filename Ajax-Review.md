@@ -10,13 +10,18 @@ How to
 
 
 `var xmlhttp = New XMLHttpRequest();`
-`xmlhttp.onreadystatechange=myfunc;
-httpRequest.open('get','url adress',bAsync);
-httpRequest.send();
-`
-myfunction{
-    if (httpRequest.onreadystatechange==4 & httpRequest.status==200){
-       document.getElementByID("Catalog").innerHtml = httpRequest.
-}`
-
+`function loadXMLDoc(url,cfunc){`
+`   xmlhttp.onreadystatechange=cfunc;`
+`   xmlhttp.open('GET',url,true);`
+`   xmlhttp.send();`
+`}`
+`...`
+`//`
+`function myfunction() {`
+`    loadXMLDoc("ajax_info.txt",function() {`
+`       if (xmlhttp.onreadystatechange==4 && xmlhttp.status==200){`
+`          document.getElementByID("Catalog").innerHtml = xmlhttp.responseText;`
+`       }`
+`     )`
+`}`
 
