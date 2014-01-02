@@ -11,7 +11,7 @@ How to
 
 `var xmlhttp = New XMLHttpRequest();`
 
-`function loadXMLDoc(url,cfunc){`
+`function loadXMLDoc(url,cfunc){ //realize the xmlhttprequest`
 
 `   xmlhttp.onreadystatechange=cfunc;`
 
@@ -32,3 +32,4 @@ How to
 `     )`
 `}`
 
+'<button type="button" onclick="myFunction()">Change Content</button>'
