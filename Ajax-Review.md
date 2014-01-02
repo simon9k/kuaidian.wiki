@@ -33,3 +33,5 @@ How to
 `}`
 
 <button type="button" onclick="myFunction()">Change Content</button>
+
+use xml data could bring much more power and consistance
