@@ -8,8 +8,8 @@ Ajax is a thenique to create interactive and fast and dynamic web page.
 How to
    JavaScript like this:
 
-`if (i<n;i==0;i++) {`
-`}`
+`if (i<n;i==0;i++) {
+}`
 `
 var httpRequest = New xmlhttprequest;
 httpRequest.onreadystatechange=function{
