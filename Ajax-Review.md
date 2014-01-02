@@ -9,12 +9,14 @@ How to
    JavaScript like this:
 
 
-`var httpRequest = New xmlhttprequest;
-httpRequest.onreadystatechange=function{
+`var xmlhttp = New XMLHttpRequest();`
+`xmlhttp.onreadystatechange=myfunc;
+httpRequest.open('get','url adress',bAsync);
+httpRequest.send();
+`
+myfunction{
     if (httpRequest.onreadystatechange==4 & httpRequest.status==200){
        document.getElementByID("Catalog").innerHtml = httpRequest.
 }`
 
-httpRequest.open('get','url adress',bAsync);
-httpRequest.send();
 
