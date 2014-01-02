@@ -10,7 +10,6 @@ How to
 
 
 `var xmlhttp = New XMLHttpRequest();`
-
 `function loadXMLDoc(url,cfunc){`
 
 `   xmlhttp.onreadystatechange=cfunc;`
