@@ -1,17 +1,26 @@
-It's very easy to make some words **bold** and other words *italic* with Markdown. You can even [link to Google!](http://google.com).
+1. Web API
+1. EF&DB
+1. SPA
+1. Cloud: AZuer
+1. Unit Test & A/B Test
+1. Deploy
+1. Security
 
-create the RESTful **Web API** based on **EF**
+#### 1. create the RESTful **Web API** based on **EF**
 * category 
  * merchant include
- * CRUD
+ * CRUD 
 * products
  * CRUD
 * productDetail
- * CRUD
+ * CRUD 
 
-1. img
-1. Unit Test
-1. DevExtreme using
+#### 1. img
+ 1. 上传
+ 1. 压缩
+
+1. 1. #### 1. Unit Test
+1. 1. #### 1. DevExtreme using
 
 [link to me](http://weibo.com/u/2269311303/home?leftnav=1&wvr=5)
 
