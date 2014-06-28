@@ -1,3 +1,20 @@
+It's very easy to make some words **bold** and other words *italic* with Markdown. You can even [link to Google!](http://google.com).
+
+create the RESTful **Web API** based on **EF**
+* category 
+ * merchant include
+ * CRUD
+* products
+ * CRUD
+* productDetail
+ * CRUD
+
+1 img
+1 Unit Test
+1 DevExtreme using
+
+[link to me](http://weibo.com/u/2269311303/home?leftnav=1&wvr=5)
+
 搭建一个平台、高效，非常熟练
 
 # Cloud Server
