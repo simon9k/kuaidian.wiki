@@ -9,9 +9,9 @@ create the RESTful **Web API** based on **EF**
 * productDetail
  * CRUD
 
-1 img
-1 Unit Test
-1 DevExtreme using
+1. img
+1. Unit Test
+1. DevExtreme using
 
 [link to me](http://weibo.com/u/2269311303/home?leftnav=1&wvr=5)
 
