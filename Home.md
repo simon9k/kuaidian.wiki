@@ -1,2 +1,13 @@
-Welcome to the kuaidian wiki!
-学习，需要坚持[界面1](https://www.box.com/s/zvpnfnqblpah4rx9ik02)
+# h1 How to survive, How to succeed?
+
+1. 以真诚的态度对待事业；
+1. 科技是第一生产力；
+1. 不玩没用的；
+1. 尊重人性；
+1. 活到老,学到老；
+1. 坚持 & 选择;
+1. 天空无限高;
+1. 没用借口;
+
+
+
