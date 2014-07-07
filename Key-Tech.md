@@ -1,10 +1,22 @@
 1. Web API
+ * ? authorization:如何受控访问特定API, MVC的相关实现不错，问题是：前端如果采用非MVC实现问题在哪里；如果采用weibo、wechat登陆又如何？
+ * ? 完整彻底的单元测试；
 1. EF&DB
+ * ? 发布到Azure的问题：中国Azure需要相关设置；
+ * ? 效率问题
+
 1. SPA
+ * Bootstrap等技术是否可以应用
+ * 最领先的技术是哪些
+ * 生成App可行吧：Webview
 1. Cloud: AZuer
+ * 需大量实践
+ * Message等技术采用
+
 1. Unit Test & A/B Test
 1. Deploy
 1. Security
+
 
 #### 1. create the RESTful **Web API** based on **EF**
 * category 
