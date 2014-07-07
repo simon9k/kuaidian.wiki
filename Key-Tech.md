@@ -64,3 +64,6 @@ responsable web:asp.net上有一个视频提到基本的要点，要尽快掌握
 #GitHub
 代码管理、发布管理、知识管理、流程管理
 Markdown editor
+
+Android Print
+搜索国内网站，发现一些可支持打印的票据打印机；必须开发Android APP啊！
