@@ -1,11 +1,14 @@
-1. Web API
- * ? authorization:如何受控访问特定API, MVC的相关实现不错，问题是：前端如果采用非MVC实现问题在哪里；如果采用weibo、wechat登陆又如何？
- * ? 完整彻底的单元测试；
-1. EF&DB
- * ? 发布到Azure的问题：中国Azure需要相关设置；
- * ? 效率问题
+**得得得**
 
-1. SPA
+**1. Web API** 
+ 1. ? authorization:如何受控访问特定API, MVC的相关实现不错，问题是：前端如果采用非MVC实现问题在哪里；如果采用weibo、wechat登陆又如何？
+ 1. ? 完整彻底的单元测试；
+
+**2. EF&DB**
+ 1. ? 发布到Azure的问题：中国Azure需要相关设置；
+ 1. ? 效率问题
+
+**3. SPA**
  * Bootstrap等技术是否可以应用
  * 最领先的技术是哪些
  * 生成App可行吧：Webview
