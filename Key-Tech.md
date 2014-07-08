@@ -12,7 +12,15 @@
  * Bootstrap等技术是否可以应用
  * 最领先的技术是哪些
  * 生成App可行吧：Webview
-1. Cloud: AZuer
+
+**4. Mobile(Hybrid) APP**
+ * Cordova 方式，build APP based on Html,Jscript,CSS
+ * DevExtrem,shencha Ext JS,是这样的高级FrameWork
+ * 底层的应该是Jquery mobile, angulrR, Knockout(动态数据显示）,Bootstrap(Responsive Web Design)
+ * **Cordova 是彻底依靠Webview吗？那么微软.net MVC的输出的网页也可以用吗?如果是我想象中的纯浏览器抱起来的Hybird APP，应该后天用.net没用问题，但是为什么还要这些Html,Jscript,CSS呢，Cordova不是把这些转换成Native代码了吧。
+ * 学习了解Cordova
+
+**5. Cloud: AZuer**
  * 需大量实践
  * Message等技术采用
 
