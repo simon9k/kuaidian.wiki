@@ -1,4 +1,4 @@
-**得得得**
+
 
 **1. Web API** 
  1. ? authorization:如何受控访问特定API, MVC的相关实现不错，问题是：前端如果采用非MVC实现问题在哪里；如果采用weibo、wechat登陆又如何？
