@@ -2,7 +2,9 @@
 
 App must have authentication system, asp.net Identity is the solution which MS provided now.
 
- [web-sites-dotnet-deploy-aspnet-mvc-app-membership-oauth-sql-database](http://azure.microsoft.com/en-us/documentation/articles/web-sites-dotnet-deploy-aspnet-mvc-app-membership-oauth-sql-database/)
+1.  [web-sites-dotnet-deploy-aspnet-mvc-app-membership-oauth-sql-database](http://azure.microsoft.com/en-us/documentation/articles/web-sites-dotnet-deploy-aspnet-mvc-app-membership-oauth-sql-database/)
+
+1. [Building a simple ToDo application with ASP.NET Identity and associating Users with ToDoes](http://blogs.msdn.com/b/webdev/archive/2013/10/20/building-a-simple-todo-application-with-asp-net-identity-and-associating-users-with-todoes.aspx)
 
 design:
 * store owner can see orders belong to his store only;
