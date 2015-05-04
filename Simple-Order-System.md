@@ -1,7 +1,7 @@
 ## Create Order ##
-Orders list --EF
-Create Order
-Create Order from Cookie
+1. Orders list --EF
+1. Create Order
+1. Create Order from Cookie
 
 register
 login
