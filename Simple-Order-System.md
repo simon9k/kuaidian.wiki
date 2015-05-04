@@ -1,8 +1,10 @@
 ## Create Order ##
-Orders Table
+Orders list --EF
+Create Order
+Create Order from Cookie
 
-EF
-WebAPI
+register
+login
 
 
 ## Submit Order
