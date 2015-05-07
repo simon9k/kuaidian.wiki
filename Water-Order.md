@@ -16,7 +16,11 @@
 ## tech
 1. use the popular SAAS (payment....)
 1. 开发过程优化
-1. 微商的差异？
+
+## business pattern
+1. 微商的差异？: book, coupon, chat
 1. hire freelancer
 
+## Dev Process
+1. Github as SVC, issues, milestone, release
 
