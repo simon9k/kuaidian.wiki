@@ -1,4 +1,4 @@
-## for Doctor
+## to Doctor
 1. get more qualified patient
 1. get extra income
 1. get more data
