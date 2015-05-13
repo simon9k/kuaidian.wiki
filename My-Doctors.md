@@ -23,4 +23,6 @@
 1. online enquire to doctor（根据病人自身情况设计的...)
 1. submit privat daily data to doctor, 特定设计的，帮助医生了解情况
 1. 提交全面情况，在就诊前准备好必须材料，或者检查等
+1. 就诊排队提醒（提醒排队情况）
+
 
