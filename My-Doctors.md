@@ -16,3 +16,11 @@
 1. 智能化？
 1. 低级别医生筛选？
 
+## service
+1. online helpful document to patient
+1. online quize to patient
+1. Doctor business hour or schedual
+1. online enquire to doctor（根据病人自身情况设计的...)
+1. submit privat daily data to doctor, 特定设计的，帮助医生了解情况
+1. 提交全面情况，在就诊前准备好必须材料，或者检查等
+
