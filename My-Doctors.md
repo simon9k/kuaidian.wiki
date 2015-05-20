@@ -1,3 +1,8 @@
+以医生为中心
+隐形平台，或者更像一个工具平台，如QQ、Wechat，让医生自由发挥；春雨等，是把医生“纳入”自己的体系了；
+私人诊所可用？
+
+
 ## to Doctor
 1. get more qualified patient
 1. get extra income
