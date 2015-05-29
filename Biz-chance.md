@@ -7,3 +7,6 @@
 1. Sport air video(remote control plane)
 1. Home teacher system( schedule, document, 教学过程记录）
 1. 竞赛报名组织（国像、滑冰、钢琴）
+1. Carb 评估 & 摄入+消耗
+1. football game organize
+
