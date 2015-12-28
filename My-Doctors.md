@@ -34,6 +34,7 @@
 1. get a doctor who know him or her, and believable
 1. record treat process
 1. daily way to record self treat undercare by doctor
+1. 预防为重（Cuba）：体检方案（各项体检搭配、解答、解读、费用组合）
 
 
 ## high light
