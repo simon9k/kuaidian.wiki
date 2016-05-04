@@ -25,8 +25,8 @@ conclusion：
 1. [Green Spirit](https://www.evernote.com/shard/s167/sh/e02fdff6-d734-41c4-abd8-d6e5b8581566/29f7c74c2c5ac85b27282563fc729b0e)
 
 1. [Hyundai Nano Garden](https://www.evernote.com/shard/s167/sh/84b1df7d-0a77-4628-b079-9331b53c9d39/7706d7d62851f4f5facfc9cdd12032ba）
-
-，或者[类似](http://pin.it/hWIv3eq)
+1. [Hyundai Nano Garden](https://www.evernote.com/shard/s167/sh/84b1df7d-0a77-4628-b079-9331b53c9d39/7706d7d62851f4f5facfc9cdd12032ba)
+1. 或者[柜式种植箱](http://pin.it/hWIv3eq)
 
 
 step by step:
