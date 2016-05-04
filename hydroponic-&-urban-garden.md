@@ -4,19 +4,31 @@
 
 1. 西方国家要领先很多，从产业链、流行度、技术水平、设计等，各个方面比国内超前。
 1. 国内也有一定热度，但是好像很乱（产品设计差、鱼目混杂等）；
-1. 有一些大公司好像涉足：[现代公司的产品hyundai](https://www.evernote.com/shard/s167/sh/84b1df7d-0a77-4628-b079-9331b53c9d39/7706d7d62851f4f5facfc9cdd12032ba)
+1. 有一些大公司好像涉足：[现代公司的产品hyundai Nano Garden](https://www.evernote.com/shard/s167/sh/84b1df7d-0a77-4628-b079-9331b53c9d39/7706d7d62851f4f5facfc9cdd12032ba)
 
 
 conclusion：
+
 1. blue sea
 1. 产业、产品模式还要创新，现在的产品，不能引爆市场、满足市场需求
 
 产业痛点：
+
 1. hydroponic, 看上去还是很美，但是实际上呢？复杂、信息紊乱、渠道紊乱、收效不大、投入精力不少、脏乱、等待时间长、不漂亮、不酷
 1. 收入不够、客户散乱不聚集
 
 
 优秀的公司：
+
 1. 国内的：[iGardem种植箱家庭屋顶阳台种菜盆长方形菜园种菜槽设备特大花盆](https://world.tmall.com/item/35714676004.htm?id=35714676004&ali_refid=a3_419108_1006:1106838533:N:%E9%98%B3%E5%8F%B0%E7%A7%8D%E8%8F%9C%E7%9B%86:47378ac7e864f10fb00bc7be71c429ef&ali_trackid=1_47378ac7e864f10fb00bc7be71c429ef&spm=a220m.1000858.0.0.Aj8Jdy&sku_properties=13672871:3226348)，该公司在天猫店制作专业，产品设计美观、强调了质量等，交易额不小；
-1. 
+1. 国内：另外一家成都的企业，它的网站表明，它把这个产业进行了综合，包括：种植园、生态蔬菜品尝餐厅、培训、产品销售等，聚集到一起。这种启示是，充分发掘产业的商务机会；
+1. [Green Spirit](https://www.evernote.com/shard/s167/sh/e02fdff6-d734-41c4-abd8-d6e5b8581566/29f7c74c2c5ac85b27282563fc729b0e)
+1. [Hyundai Nano Garden](https://www.evernote.com/shard/s167/sh/84b1df7d-0a77-4628-b079-9331b53c9d39/7706d7d62851f4f5facfc9cdd12032ba），或者[类似](http://pin.it/hWIv3eq)
+
+
+step by step:
+
+1. 开种
+1. 不断搜索
+
 
