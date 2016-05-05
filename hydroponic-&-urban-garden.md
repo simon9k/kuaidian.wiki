@@ -25,6 +25,7 @@ conclusion：
 1. [柜式种植箱1 Hyundai Nano Garden](https://www.evernote.com/shard/s167/sh/84b1df7d-0a77-4628-b079-9331b53c9d39/7706d7d62851f4f5facfc9cdd12032ba)
 1. [柜式种植箱2](http://pin.it/hWIv3eq)
 1. [The Volksgarden® is a rotary hydroponics system ](https://www.evernote.com/shard/s167/sh/892eda6e-e24b-46c7-bb1c-6442d8fd053c/9ad5902c03931f209167e5eda41e6dca)
+1. [荷兰岩棉种植](http://v.iqilu.com/2013/10/19/3957353.shtml)：圣戈班Cultilene公司，30年前荷兰政府不允许往土地中施放农药，农民被迫转向岩棉栽培。整个farm，其实类似一个工厂。高投入、精确控制的生产
 
 
 step by step:
