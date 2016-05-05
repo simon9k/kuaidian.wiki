@@ -42,3 +42,5 @@ step by step:
 科迪马 CODEMA Systems Group科迪马 CODEMA Systems Group
 
 [石岩面种植分析：工农业岩棉区别，产业问题](http://baike.baidu.com/link?url=aZGSaZR44vDoA7msZ_oP7aV6owP_tFTfE4HG8VTvtFcR0Tki8xLik8eSzGpEoTzbE72Xkj5zF5eKbuKkE1AGuK)
+
+[业界人物](http://www.onezh.com/web/huodong_40001.html)
