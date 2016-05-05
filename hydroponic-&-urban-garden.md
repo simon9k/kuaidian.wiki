@@ -1,4 +1,3 @@
-[一家典范](https://www.evernote.com/shard/s167/sh/892eda6e-e24b-46c7-bb1c-6442d8fd053c/9ad5902c03931f209167e5eda41e6dca)
 
 从网上的搜索来看（国内外都搜索了）：
 
@@ -25,6 +24,7 @@ conclusion：
 1. 工厂式作坊[Green Spirit](https://www.evernote.com/shard/s167/sh/e02fdff6-d734-41c4-abd8-d6e5b8581566/29f7c74c2c5ac85b27282563fc729b0e)
 1. [柜式种植箱1 Hyundai Nano Garden](https://www.evernote.com/shard/s167/sh/84b1df7d-0a77-4628-b079-9331b53c9d39/7706d7d62851f4f5facfc9cdd12032ba)
 1. [柜式种植箱2](http://pin.it/hWIv3eq)
+1. [The Volksgarden® is a rotary hydroponics system ](https://www.evernote.com/shard/s167/sh/892eda6e-e24b-46c7-bb1c-6442d8fd053c/9ad5902c03931f209167e5eda41e6dca)
 
 
 step by step:
@@ -34,5 +34,6 @@ step by step:
 
 
 种植品种：时尚、高价值
+
 1. 橡叶生菜
 1. 
