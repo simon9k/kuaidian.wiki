@@ -37,3 +37,6 @@ step by step:
 
 1. 橡叶生菜
 1. 
+
+
+[石岩面种植分析：工农业岩棉区别，产业问题](http://baike.baidu.com/link?url=aZGSaZR44vDoA7msZ_oP7aV6owP_tFTfE4HG8VTvtFcR0Tki8xLik8eSzGpEoTzbE72Xkj5zF5eKbuKkE1AGuK)
