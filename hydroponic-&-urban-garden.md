@@ -46,3 +46,6 @@ step by step:
 [业界人物](http://www.onezh.com/web/huodong_40001.html)
 
 [上海胜益农业科技](http://www.xn--hzyt8s.com/)该公司有箱式种植箱等适合室内种植的产品，但网站看上去很烂、死气沉沉
+
+[水培视频，聚苯定植板（不同空规格）](http://v.youku.com/v_show/id_XNjQ3MDgyNzk2.html?from=y1.2-1-174.4.1-1.1-1-2-0-0)介绍比较细致：营养液配置是最关键的...(品种、阶段、实际情况不同而调整配置）、增氧设施极为重要...
+
