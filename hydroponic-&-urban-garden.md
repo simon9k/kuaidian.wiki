@@ -44,3 +44,5 @@ step by step:
 [石岩面种植分析：工农业岩棉区别，产业问题](http://baike.baidu.com/link?url=aZGSaZR44vDoA7msZ_oP7aV6owP_tFTfE4HG8VTvtFcR0Tki8xLik8eSzGpEoTzbE72Xkj5zF5eKbuKkE1AGuK)
 
 [业界人物](http://www.onezh.com/web/huodong_40001.html)
+
+[上海胜益农业科技](http://www.xn--hzyt8s.com/)该公司有箱式种植箱等适合室内种植的产品，但网站看上去很烂、死气沉沉
