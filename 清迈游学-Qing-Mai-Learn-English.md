@@ -1,6 +1,7 @@
 性价、花费时间等，比较合适的方式，让孩子有国际交流经验，提高英语水平。
 
 **apr/may, 要早点登记**
+**prem, 看上去国际范、设备好**
 
 
 ###游学和学校###
@@ -41,24 +42,30 @@ Please enrol before the end of May.
 
 四）Christian German School Chiangmai (CDSC) ●德国基督教国际学校
 学校网址： http://www.cdsc.ac.th/index.php/de/ 
+
 **德语，可以学习一点德语 ，有德语的summer camp，目的是教德语**
 
 五）American Pacific International School (APIS) ●太平洋国际学校
 成立于 1997年 课程 - 美制 & IB国际文凭课程
 学校网址： http://www.apis.ac.th/ 
+
 **Summer Camp, 住校式的**
 
 六）Grace International School ●格蕾丝国际学校 成立于 1999年 课程-美制 学生数量： 500
 学校网址：http://www.gisthailand.org/about-us-2/history/
+
 **宗教色彩浓厚**
 
 七）Prem Trimsular International School (PTIS)●普林国际学校 成立于 2001年 课程-IB国际文凭课程（International Baccalaureate Curriculum ） 学生数量：400+
 全IB国际文凭课程。
 普林国际学校位于美令（Mae Rim），拥有良好的体育设施。这也是清迈学费最贵的一所国际学校。（约50万铢一年）
 学校网址：http://www.threegeneration.org/ 
-**设施出色多了，与其它学校比，高大上多了。**
+
+**设施出色多了，与其它学校比，高大上多了。 Summer English School 不错，时间也OK**
 
 八）Varee International School ● Varee国际学校
 成立于 2010年 课程-英制 学生数量：100+
 学校网址：http://international.varee.ac.th/ 
+
 ** 学校师资力量介绍倒是一堆欧美籍，好像没有summer camp等 **
+
