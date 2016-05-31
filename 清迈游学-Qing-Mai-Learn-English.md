@@ -59,7 +59,7 @@ Please enrol before the end of May.
 七）Prem Trimsular International School (PTIS)●普林国际学校 成立于 2001年 课程-IB国际文凭课程（International Baccalaureate Curriculum ） 学生数量：400+
 全IB国际文凭课程。
 普林国际学校位于美令（Mae Rim），拥有良好的体育设施。这也是清迈学费最贵的一所国际学校。（约50万铢一年）
-学校网址：http://www.threegeneration.org/ 
+学校网址：https://ptis.ac.th/,  http://www.threegeneration.org/ 
 
 **设施出色多了，与其它学校比，高大上多了。 Summer English School 不错，时间也OK**
 
