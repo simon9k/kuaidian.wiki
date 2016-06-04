@@ -49,3 +49,8 @@ step by step:
 
 [水培视频，聚苯定植板（不同空规格）](http://v.youku.com/v_show/id_XNjQ3MDgyNzk2.html?from=y1.2-1-174.4.1-1.1-1-2-0-0)介绍比较细致：营养液配置是最关键的...(品种、阶段、实际情况不同而调整配置）、增氧设施极为重要...;
 讲得最清楚的视频了。如果直接在聚苯定植板上安装上育苗的海绵，就不用来回移苗了，减少操作次数；当然这是为在家庭养殖而言。
+
+
+屋顶种植：[屋顶](http://www.gelingreen.com/yyxw/321.html)
+阳台设计
+立体绿墙：[办公室](http://www.gelingreen.com/mtbd/68.html)
