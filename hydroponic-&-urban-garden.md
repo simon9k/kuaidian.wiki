@@ -55,3 +55,9 @@ step by step:
 阳台设计
 立体绿墙：[办公室](http://www.gelingreen.com/mtbd/68.html)
 [海纳尔，一家绿装公司](http://www.hannor.com/)
+
+## 友商 ##
+[智慧菜园](http://news.cntv.cn/20110519/101176.shtml)，国营企业类似，不确定产品现状。京鹏
+[简要说明](http://www.wenkuxiazai.com/doc/60e98cba7f1922791788e853.html)
+
+
