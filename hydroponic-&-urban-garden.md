@@ -61,5 +61,5 @@ step by step:
 [简要说明](http://www.wenkuxiazai.com/doc/60e98cba7f1922791788e853.html)
 [官网介绍](http://www.jingpeng.cn/serinfo.aspx?ProductsId=84&CateId=61)
 
-
+[杭州爱植](http://mt.sohu.com/20160219/n437845866.shtml)，有微信宣传
 
