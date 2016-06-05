@@ -61,5 +61,6 @@ step by step:
 [简要说明](http://www.wenkuxiazai.com/doc/60e98cba7f1922791788e853.html)
 [官网介绍](http://www.jingpeng.cn/serinfo.aspx?ProductsId=84&CateId=61)
 
-[杭州爱植](http://mt.sohu.com/20160219/n437845866.shtml)，有微信宣传
+[杭州爱植](http://mt.sohu.com/20160219/n437845866.shtml)，有微信宣传,名字好像是[宅耕科技，融资成功了](http://tech.sina.com.cn/i/2015-11-09/doc-ifxknutf1639543.shtml)，爱植这个名字很不好，搜索结果误伤很多
+
 
