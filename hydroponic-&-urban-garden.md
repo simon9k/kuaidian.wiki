@@ -59,6 +59,7 @@ step by step:
 ## 友商 ##
 [智慧菜园](http://news.cntv.cn/20110519/101176.shtml)，国营企业类似，不确定产品现状。北京京鹏，网上搜索没有价格，有搜索页面痕迹，好像18000元，那是疯了。所以现状估计是不佳。
 [简要说明](http://www.wenkuxiazai.com/doc/60e98cba7f1922791788e853.html)
+[官网介绍](http://www.jingpeng.cn/serinfo.aspx?ProductsId=84&CateId=61)
 
 
 
