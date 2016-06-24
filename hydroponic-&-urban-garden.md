@@ -90,6 +90,9 @@ step by step:
 
 ）
 
+[U_PLANET桌面种植机试用纪实](http://toutiao.com/a5331220428/)
+与菜多多类似，问题也是，没有菜多多高大上
+
 
 hydroponic Q&A
 1. 什么样的海绵是安全的？Why？
