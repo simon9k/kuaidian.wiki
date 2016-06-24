@@ -63,6 +63,13 @@ step by step:
 
 [杭州爱植](http://mt.sohu.com/20160219/n437845866.shtml)，有微信宣传,名字好像是[宅耕科技，融资成功了](http://tech.sina.com.cn/i/2015-11-09/doc-ifxknutf1639543.shtml)，爱植这个名字很不好，搜索结果误伤很多。[搜狐相关报道](http://mt.sohu.com/20160219/n437845866.shtml) [官网]（http://www.igrowcn.com/index.html）
 
+[海尔菜多多](http://www.haier.com/cn/consumer/wearAndHome/caidd/201511/t20151110_290396.shtml)
+看上去已经比较高大上了，但是好像还是没有“热销”，分析原因：价格不便宜（899）、需要耐心（一个月才能收获）、产量不大（0.15平方）、...
+海尔的宣传，还是抓住“亲子”教育，这个点，效果不是太好。
+每天能够有一斤菜就好了啊！
+
+
+
 hydroponic Q&A
 1. 什么样的海绵是安全的？Why？
 1. 哪一种营养液最好？Why？
