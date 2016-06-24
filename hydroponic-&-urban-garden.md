@@ -93,9 +93,13 @@ step by step:
 [U_PLANET桌面种植机试用纪实](http://toutiao.com/a5331220428/)
 与菜多多类似，问题也是，没有菜多多高大上
 
+[琪树科技家庭垂直农场智能种菜机 ](https://item.taobao.com/item.htm?spm=a21f2.7918495.1000002.61.mDjPg1&id=525452055284)
+与菜多多比，就是大...
+
+
+
 
 hydroponic Q&A
 1. 什么样的海绵是安全的？Why？
 1. 哪一种营养液最好？Why？
 1. 
-
