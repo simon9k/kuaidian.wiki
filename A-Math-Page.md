@@ -1,3 +1,14 @@
+##目的##
+1. 四则运算解答/评判
+1. 一道题
+1. 一套题
+1. 随机自动产生题目（一定限制下，如10以内加法）
+1. 一页一题，一页多题
+1. 微信/web/app
+1. cloud web service
+1. wechat账户登录
+1. 成绩记录
+
 ##最简单四则运算##
 1. show Item(题目), Answer, Check
 1. imput Answer triger Check
