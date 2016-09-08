@@ -8,3 +8,4 @@
 1. deploy on local mathine, visite the web from diffrent devices
 1. deploy on azure
 1. 实现webservice
+1. css makeup
