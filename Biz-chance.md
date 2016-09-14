@@ -1,3 +1,5 @@
+1. figure skating web/webchat
+1. barbershop queueing
 1. 室内种植
 1. 绿色蔬菜store（在BI关于一个自助蔬菜store中，看到的郁郁葱葱、五颜六色的蔬菜，铺满货柜......)
 1. Thailand english tour
