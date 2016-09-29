@@ -5,6 +5,7 @@
 1. 服务端发题目的webservice/webAPI
     1. 定义数据结构，封装webAPI[参考‘Getting Started with ASP.NET Web API 2 (C#)’](http://www.asp.net/web-api/overview/getting-started-with-aspnet-web-api/tutorial-your-first-web-api)
     1. View中如何充分利用razor，而不是纯js等编程，参考[Accessing Your Model's Data from a Controller](http://www.asp.net/mvc/overview/getting-started/introduction/accessing-your-models-data-from-a-controller), 可以了解view中访问Model层，利用razor的方便性进行编程，**但是，这样是否将客户端（view），与API绑定太紧，失去采取webAPI的意义（松耦合/跨平台）**
+    1. 还是应该利用mvc方式进行基础开发（一个完整的页面应用），未来在提供webAPI为其它平台App提供支持
 
 1. DB
   
