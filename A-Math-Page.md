@@ -2,13 +2,21 @@
 1. 在模拟题目的基础上，显示出题目
     1. 题目的定义/数据结构设计
     1. 题目回答/判定
-1. 服务端发题目的webservice
+1. 服务端发题目的webservice/webAPI
+    1. 定义数据结构，封装webAPI[参考‘Getting Started with ASP.NET Web API 2 (C#)’](http://www.asp.net/web-api/overview/getting-started-with-aspnet-web-api/tutorial-your-first-web-api)
+    1. View中如何充分利用razor，而不是纯js等编程
 1. DB
   
 
 2元题目：1题目 vs 1答案 vs 直接可比较判断对错
 自动化测试
 
+##coding##
+1. SPA(Single Page Application), 本身具备一定的技术复杂性，需要投入时间成本，其实可以放开先；
+1. 关于“四则运算”题目问题，一道题包括若干小题，其本质还是应该为“多vs多题目”，即，有多个答案区，需要回答和评判，这样的设计，可以从根本上解决这种题目的数据结构设计问题，保持了面对未来不同题目类型的数据结构一致性；
+
+
+#卖给美国人，他们不是开始羡慕中国的理科教育吗？#
 
 ##问题/痛点##
 1. 作业要每天发纸质的卷子等，制作/发放/管理等，都是工作量，且携带困难（对于低年级学生）；
