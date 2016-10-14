@@ -1,11 +1,7 @@
-<b>html</b>
-<h3>Math</h3>
-<p>list of the item </p>
-
-
 ##todo##
 1. 在模拟题目的基础上，显示出题目
     1. 题目的定义/数据结构设计
+        1.文本：包含tag的类html文本，以便在客户端可以格式化显示，就有点像github的wiki；其中插入“答案”块，指示答案设定位置/答案本身；
     1. 题目回答/判定
 1. 服务端发题目的webservice/webAPI
     1. 定义数据结构，封装webAPI[参考‘Getting Started with ASP.NET Web API 2 (C#)’](http://www.asp.net/web-api/overview/getting-started-with-aspnet-web-api/tutorial-your-first-web-api)
