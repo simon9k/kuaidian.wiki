@@ -10,5 +10,5 @@
 1. 没用借口;
 1. 拼命工作、拼命生活
 
-
+![ddd](https://cloud.githubusercontent.com/assets/1118271/19387349/49f932f0-924c-11e6-87d7-c285434847ab.png)
 
