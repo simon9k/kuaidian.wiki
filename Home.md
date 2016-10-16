@@ -12,3 +12,4 @@
 
 ![ddd](https://cloud.githubusercontent.com/assets/1118271/19387349/49f932f0-924c-11e6-87d7-c285434847ab.png)
 
+<input type="text" id="name" name="name" value="ddd2"/>
