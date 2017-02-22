@@ -11,7 +11,7 @@
 1. figure skating web/webchat
 1. barbershop queueing
 1. Thailand english tour
-1. 家庭室内游泳盆（游泳训练、spa）
+1. 家庭室内游泳盆（游泳训练、spa etc，but 如果先考虑你的楼面承重能力，一班在200kg/平方米，而一平方泳池至少1000kg）
 1. 在线调研、问答系统(小区服务调研，学校调研，腾讯有免费的。。。）
 1. 化验检验机构
 1. Swimming trainning
