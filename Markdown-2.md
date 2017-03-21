@@ -1,4 +1,11 @@
-3-20 stackedit installed
+
+## 3-21 after installed
+* 如何扩展功能（加入**Answer**)
+* 如何**嵌入**到大系统中
+* 系统概要设计（quiz）
+
+## 3-20 stackedit installed
+
 1. 下载nodeJS（.msi)安装 (npm安装目录加入到path中，可以全局命令行模式下运行）
 1. 安装git（官网下载安装，否则安装gulp要失败。nodeJS采用git来下载东东）
 1. 安装bower （npm install -g bower）
