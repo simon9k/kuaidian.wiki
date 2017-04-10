@@ -8,7 +8,12 @@
     1. 协助组织服务：微信公众号/报名/彩页/收费/记账/路线交通/人员通知提醒/照片视频处理/照片/视频处理：挑选好照片...   体力活（分发出去）
 
 
-1. 阳台蔬菜+ food scrap fertilizer (zera)
+1. 阳台蔬菜+ food scrap fertilizer (zera, how to get great fermentor , homebrew,indoor food recycler )
+````
+We believe we are the first to market in the U.S. with an indoor food recycler that converts a week's worth of food waste into ready-to-use homemade fertilizer within 24 hours.
+* Competitive products take at least a week to process and the output is not as uniform. 
+There are other products on the market in the U.S. that are purely "food dehydrators" that do not have an additive and do not progress the food decomposition as far as Zera™ Food Recycler.
+````
 1. IT便利店（图像/视频/音频/文档整理/发布/分发等，发布活动组织等），现在复印店的升级版？张丹现在的照片门，各种组织活动的若干事宜等）
 1. figure skate training web
 1. 室内种植（远程人员监控菜园/AI在图像识别的基础上也可以完成该项工作（未来），并协助打理；包括花草）
