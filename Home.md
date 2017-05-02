@@ -1,3 +1,7 @@
+# try Smart-home
+According to Gartner’s research, home security alarm systems have nearly doubled the adoption rates (18 per cent) of newer connected home solutions, such as home monitoring (11 per cent), home automation or energy management (9 per cent), and wellness management (11 per cent).
+
+
 # h1 How to survive, How to succeed?
 
 1. 以真诚的态度对待事业；
