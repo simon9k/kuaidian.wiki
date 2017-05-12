@@ -22,7 +22,7 @@ There are other products on the market in the U.S. that are purely "food dehydra
 1. 建材市场（地砖销售[地砖数量测算，根据铺设面积/形状]/送货/补货/退货/结算,包括家装整体如何整合，现在家装太复杂，比如，你不了解刷漆，到底哪种漆好，可以在网上分包出去吗？）
 1. 班级公众号
 1. 易县（偏远些）精致民居（短租）
-1. 私教上课预约/理发师预约，私教付费/划课
+1. **预约**：球场e 私教上课预约/理发师预约，私教付费/划课
 1. figure skating web/webchat
 1. barbershop queueing
 1. Thailand english tour
