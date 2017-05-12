@@ -9,6 +9,9 @@
 
 
 1. 阳台蔬菜+ food scrap fertilizer (zera, how to get great fermentor , homebrew,indoor food recycler )
+> 阳台蔬菜
+> 真菌肥料
+
 ````
 We believe we are the first to market in the U.S. with an indoor food recycler that converts a week's worth of food waste into ready-to-use homemade fertilizer within 24 hours.
 * Competitive products take at least a week to process and the output is not as uniform. 
