@@ -1,6 +1,7 @@
 1. 6-14 TomatoArt
     * this is a shopping mall business, not a kindergarten
-    
+    * how about a **sporty** kindergarten
+
 
 1. 6-13 call TianYi
     * TY：open business in BeiJing & ?? ,Shanghai??, but delayed in Shenzheng, fair fee about 100K/year
