@@ -5,6 +5,7 @@
 1. 6-13 call TianYi
     * TY：open business in BeiJing & ?? ,Shanghai??, but delayed in Shenzheng, fair fee about 100K/year
         * what are most challenging stuff?
+        * business model?
         * does he need partner?
         * prospect? 
         * risk?
