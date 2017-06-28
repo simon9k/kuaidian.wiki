@@ -1,3 +1,23 @@
+1. 6-28
+需要继续分析准备
+主要事项：
+    * 人
+        * hewei
+        * cai‘s sister
+        * stuff
+           * 高素质
+    * 场地
+        * 开发商：廊坊：开发商，闫威，廊坊本地资源：付等
+    * 资金 (10k内）
+        * 3M自投
+        * cai3M
+        * credit...
+    * 特色
+        * 礼貌
+        * 运动
+    * 人脉
+    * 收益：3年~5年
+
 1. 6-19 key
     * support from goverment;
     * young & talent team;
